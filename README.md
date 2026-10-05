@@ -56,7 +56,7 @@ Developing reproducible research infrastructure for opportunity discovery, simul
 ## Work with me
 
 - 🌐 [Offchain Technology](https://www.offchaintech.com)
-- 💼 [GitHub](https://github.com/vorarajesh5)
+- 💼 [Discuss a project](https://www.offchaintech.com/contact/)
 
 ---
 
